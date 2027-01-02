@@ -9,9 +9,9 @@ in github pages and elsewhere.
 
 ## Projects
 
-- **Where’s My Ride?**  
+- **Around the Block**  
   A color-matching parking puzzle game.  
-  https://xangregg.github.io/wheres-my-ride/
+  https://xangregg.github.io/around-the-block/
 
 - **Dot Scraper**  
   Finds the dots in an image of a scatterplot or dot plot and reports their locations.  
